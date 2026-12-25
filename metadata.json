@@ -1,0 +1,6 @@
+{
+  "name": "Deep Freeze",
+  "description": "A 3D voxel sandbox featuring the Minecraft 26.4 Deep Freeze update: Ice Caves, Brittle Ice, falling Icicles, Ice Crystals, Frostbite mobs, freezing mechanics, Calcite & Packed Ice building sets, Chiseled Soulshale, Jukebox playlists, and improved sky-blended fog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #141921;
+    font-family: 'Silkscreen', 'Outfit', system-ui, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-mc {
+  font-family: 'Silkscreen', monospace;
+}
+
+.font-mc-title {
+  font-family: 'Press Start 2P', 'Silkscreen', monospace;
+}
+
+.font-display {
+  font-family: 'Silkscreen', 'Barlow Condensed', system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Classic authentic Minecraft beveled UI primitives */
+.mc-btn {
+  background: #7c7c7c;
+  color: #ffffff;
+  border: 2px solid #000000;
+  box-shadow: inset 2px 2px 0 #b8b8b8, inset -2px -2px 0 #484848;
+  text-shadow: 2px 2px 0 #2b2b2b;
+  font-family: 'Silkscreen', monospace;
+  transition: background-color 80ms ease;
+}
+.mc-btn:hover:not(:disabled) {
+  background: #6c7ba8;
+  box-shadow: inset 2px 2px 0 #9ab0f0, inset -2px -2px 0 #3f4b70;
+}
+.mc-btn:active:not(:disabled) {
+  box-shadow: inset -2px -2px 0 #9ab0f0, inset 2px 2px 0 #3f4b70;
+}
+.mc-btn:disabled {
+  background: #4e4e4e;
+  color: #9e9e9e;
+  box-shadow: inset 2px 2px 0 #666666, inset -2px -2px 0 #343434;
+}
+
+.mc-btn-green {
+  background: #3c8527;
+  color: #ffffff;
+  border: 2px solid #000000;
+  box-shadow: inset 2px 3px 0 #67c247, inset -2px -3px 0 #225414;
+  text-shadow: 2px 2px 0 #1b3b10;
+  font-family: 'Silkscreen', monospace;
+}
+.mc-btn-green:hover:not(:disabled) {
+  background: #4b9e33;
+  box-shadow: inset 2px 3px 0 #82e061, inset -2px -3px 0 #2a6819;
+}
+
+.mc-panel {
+  background: #c6c6c6;
+  color: #3f3f3f;
+  border: 3px solid #000000;
+  box-shadow: inset 3px 3px 0 #ffffff, inset -3px -3px 0 #555555;
+  font-family: 'Silkscreen', monospace;
+}
+
+.mc-slot {
+  background: #8b8b8b;
+  border: 2px solid #000000;
+  border-color: #373737 #ffffff #ffffff #373737;
+}
+.mc-slot:hover {
+  background: #9f9f9f;
+}
+
+.mc-slot-active {
+  background: #9e9e9e;
+  border: 3px solid #f8fafc;
+  box-shadow: 0 0 0 2px #000000, inset 0 0 0 1px #525252;
+}
+
+.mc-hotbar-frame {
+  background: rgba(24, 24, 24, 0.72);
+  border: 2px solid #000000;
+  box-shadow: inset 0 0 0 2px #5c5c5c;
+}
+
+.mc-splash {
+  animation: mc-splash-pulse 0.75s ease-in-out infinite alternate;
+}
+
+@keyframes mc-splash-pulse {
+  from {
+    transform: rotate(-14deg) scale(1);
+  }
+  to {
+    transform: rotate(-14deg) scale(1.07);
+  }
+}
+
+.mc-shadow {
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.85);
+}
